@@ -13,6 +13,7 @@ Based in Ukraine, working remotely as a B2B contractor. Available to start right
 
 ## Projects
 - [QAOpsPlaywright](https://github.com/Zeus625/QAOpsPlaywright): Playwright UI and API tests, negative scenarios, data-driven tests, CI with GitHub Actions
+- [OpenEMR-Testing](https://github.com/Zeus625/OpenEMR-Testing): manual testing of a healthcare system (OpenEMR). Test plan, 23 test cases, test results and 4 bug reports with screenshots
 - 🔨 Currently working on a new test automation project with Playwright and TypeScript
 
 ## Tools
